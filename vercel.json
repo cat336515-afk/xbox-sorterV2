@@ -1,0 +1,10 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . || exit 1",
+  "git": {
+    "deploymentEnabled": {
+      "gitlab": true
+    }
+  }
+}
